@@ -41,4 +41,4 @@ ht-degree: 0%
 
 该示例组有两名决策者，但没有影响者或实践者。 三个相同贡献的角色和每个角色一个成员的默认阈值下，其完整性分数约为33%。 添加其他决策者不会填充缺少的角色；要确定所需的范围，请查看模板完整性设置。
 
-有关详细信息，请参阅用户指南中的&#x200B;[_购买群组_](https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-overview)。
+有关详细信息，请参阅用户指南中的&#x200B;[_购买群组_](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-overview)。

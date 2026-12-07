@@ -47,4 +47,4 @@ ht-degree: 1%
 
 事件示例指定了&#x200B;_Luma Secure_&#x200B;和&#x200B;_上一阶段：感知_，但未显示&#x200B;_新阶段_&#x200B;约束。 这不限于意识到意图的过渡。 仅添加场景所需的限制，且不要复制过期的演示日期。
 
-有关详细信息，请参阅用户指南中的&#x200B;[_购买团体阶段_](https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-group-stages)。
+有关详细信息，请参阅用户指南中的&#x200B;[_购买团体阶段_](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-group-stages)。
