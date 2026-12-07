@@ -20,7 +20,7 @@ ht-degree: 0%
 
 本教程面向希望将目标客户与适当的利益相关者关联起来并确定购买组角色覆盖范围差距的营销人员和管理员。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509254/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509272/?captions=chi_hans&learn=on)
 
 >[!NOTE]
 >
